@@ -1,0 +1,1 @@
+ALTER TABLE `narratives` ADD `narrativeSegments` text;

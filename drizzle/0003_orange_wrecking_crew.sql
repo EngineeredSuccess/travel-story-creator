@@ -1,0 +1,1 @@
+ALTER TABLE `projects` ADD `language` enum('en','pl') DEFAULT 'en' NOT NULL;

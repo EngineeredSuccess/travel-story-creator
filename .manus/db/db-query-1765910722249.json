@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE projects SET status = 'ready' WHERE id = 90001;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ZWJaB9mykkur4u.c4c5d0e8f24b --database jNGXLnvYdtmhHw2rgNmQDs --execute UPDATE projects SET status = 'ready' WHERE id = 90001;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 617
+}

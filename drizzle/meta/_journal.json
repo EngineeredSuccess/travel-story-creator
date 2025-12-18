@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765628510336,
+      "tag": "0000_thin_changeling",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765632020890,
+      "tag": "0001_flippant_runaways",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765645660077,
+      "tag": "0002_romantic_cassandra_nova",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1765900415330,
+      "tag": "0003_orange_wrecking_crew",
+      "breakpoints": true
+    }
+  ]
+}
